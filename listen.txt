@@ -1,0 +1,8 @@
+(list 1 2 3)          ;; (1 2 3)
+
+(def v (list 1 2 3))  ;; v = (1 2 3)
+v                     ;; (1 2 3)
+
+(nth (list "abc" false 99) 2)  ;; 99
+
+(print "abc")
